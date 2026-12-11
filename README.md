@@ -1,16 +1,43 @@
-## Hi there 👋
+# Tshegofatso Menyuko
 
-<!--
-**tshegofatso-menyuko/Tshegofatso-menyuko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCom Accounting Graduand | Finance & Management Accounting**
 
-Here are some ideas to get you started:
+I'm a BCom Accounting graduand from the University of Johannesburg with an interest in management accounting, financial analysis and business finance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in understanding how financial information can help businesses manage costs, improve performance and make better financial decisions.
+
+## Areas of Interest
+
+- Management Accounting
+- Financial Analysis and Reporting
+- Budgeting and Forecasting
+- Cost Management
+- Business Finance
+
+## Skills & Tools
+
+- **Accounting Software:** Xero
+- **Spreadsheets:** Microsoft Excel
+- **Data Analytics:** Power BI (currently learning)
+- **Currently Exploring:** Sage Pastel
+
+## Certifications
+
+- Xero Certified Associate – Level 1
+- Xero Certified Professional – Level 2
+- Excel Completion Certificate – Intellipaat Academy
+
+## Projects
+
+Practical projects involving financial analysis, accounting and business performance will be added here.
+
+## Education
+
+**University of Johannesburg**
+
+Bachelor of Commerce in Accounting  
+2023 – 2026
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/tshegofatso-menyuko-744280293/)
